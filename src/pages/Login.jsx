@@ -48,7 +48,28 @@ export default function Login() {
             <p className="text-xs text-white/50 mt-2">On track — your balance lasts until your next allowance on 1 Dec.</p>
           </div>
         </div>
-        <p className="relative text-xs text-white/40 flex items-center gap-1.5"><ShieldCheck size={14} /> Your records are private, encrypted in transit and stored securely per account.</p>
+        <div className="relative space-y-3">
+          <p className="text-xs text-white/40 flex items-center gap-1.5">
+            <ShieldCheck size={14} />
+            Your records are private, encrypted in transit and stored securely per account.
+          </p>
+
+          <div className="border-t border-white/10 pt-3">
+            <p className="text-[10px] uppercase tracking-[0.18em] text-white/35 font-semibold mb-2">
+              Project team
+            </p>
+            <div className="flex flex-wrap gap-2">
+              <div className="rounded-xl border border-[#8165FF]/25 bg-[#8165FF]/[0.08] px-3 py-2">
+                <p className="text-xs font-semibold text-white">Krishna Mangal</p>
+                <p className="text-[10px] text-white/45 mt-0.5">26U020092</p>
+              </div>
+              <div className="rounded-xl border border-[#8165FF]/25 bg-[#8165FF]/[0.08] px-3 py-2">
+                <p className="text-xs font-semibold text-white">Ishan Johari</p>
+                <p className="text-[10px] text-white/45 mt-0.5">26U020036</p>
+              </div>
+            </div>
+          </div>
+        </div>
       </div>
       <div className="flex items-center justify-center p-5 sm:p-10">
         <div className="w-full max-w-md">
